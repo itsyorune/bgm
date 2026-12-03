@@ -2,38 +2,23 @@
  "user": {
   "id": 1302139,
   "username": "1302139",
-  "nickname": "微风"
+  "nickname": "Yorune"
  },
  "items": [
-  {
-   "id": 378862,
-   "title": "别当欧尼酱了！",
-   "original": "お兄ちゃんはおしまい！",
-   "status": "在看",
-   "type": 3,
-   "ep_status": 6,
-   "eps": 12,
-   "score": 7.6,
-   "date": "2023-01-05",
-   "cover": "covers/378862.webp",
-   "color": "#455c99",
-   "url": "https://bgm.tv/subject/378862",
-   "updated_at": "2026-11-22T16:39:20+08:00"
-  },
   {
    "id": 515594,
    "title": "关于我转生变成史莱姆这档事 第四季",
    "original": "転生したらスライムだった件 第4期",
    "status": "在看",
    "type": 3,
-   "ep_status": 12,
+   "ep_status": 24,
    "eps": 24,
    "score": 6.3,
    "date": "2026-04-03",
    "cover": "covers/515594.webp",
    "color": "#987344",
    "url": "https://bgm.tv/subject/515594",
-   "updated_at": "2026-11-20T18:00:26+08:00"
+   "updated_at": "2026-12-02T18:18:02+08:00"
   },
   {
    "id": 622206,
@@ -49,6 +34,21 @@
    "color": "#a97e4c",
    "url": "https://bgm.tv/subject/622206",
    "updated_at": "2026-11-23T13:56:07+08:00"
+  },
+  {
+   "id": 378862,
+   "title": "别当欧尼酱了！",
+   "original": "お兄ちゃんはおしまい！",
+   "status": "看过",
+   "type": 2,
+   "ep_status": 12,
+   "eps": 12,
+   "score": 7.6,
+   "date": "2023-01-05",
+   "cover": "covers/378862.webp",
+   "color": "#455c99",
+   "url": "https://bgm.tv/subject/378862",
+   "updated_at": "2026-12-02T11:03:41+08:00"
   },
   {
    "id": 407573,
